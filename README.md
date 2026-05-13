@@ -1,95 +1,14 @@
-# Screenshots gallery
+# Gallery
 
 This page is a **visual index** of the Earth Games repo: captures that show how experiences look in tooling, at runtime, and as thumbnail-style frames. It is meant for quick scanning, design review, and sharing progress without opening each game or project.
 
-Assets live under [`Screenshots/`](./Screenshots/), grouped by role:
+What's in each folder:
 
-- **Editor** — workspace and authoring views (layouts, panels, scene setup).
-- **In-Game** — what players see while running a build or session.
-- **Thumbnails** — smaller or promotional-style shots (lobbies, grids, cover-styles).
-
-Each section below lists files in **chronological capture order** (by file date), **two screenshots per row**.
+- **In-Game** — shots taken while running game scenes (what it looks like live).
+- **Thumbnails** — tighter crops or grid-style frames use for picks and previews.
+- **Editor** — the editing side when the tooling or scene setup is the point.
 
 ---
-
-## Editor
-
-<table><tr>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.11.49%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.11.49 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.11.49 AM</sub>
-  </td>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.12.10%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.12.10 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.12.10 AM</sub>
-  </td>
-</tr></table>
-
-<table><tr>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.12.56%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.12.56 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.12.56 AM</sub>
-  </td>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.13.04%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.13.04 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.13.04 AM</sub>
-  </td>
-</tr></table>
-
-<table><tr>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.13.20%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.13.20 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.13.20 AM</sub>
-  </td>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.14.32%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.14.32 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.14.32 AM</sub>
-  </td>
-</tr></table>
-
-<table><tr>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.14.47%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.14.47 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.14.47 AM</sub>
-  </td>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.15.42%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.15.42 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.15.42 AM</sub>
-  </td>
-</tr></table>
-
-<table><tr>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.17.45%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.17.45 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.17.45 AM</sub>
-  </td>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.19.15%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.19.15 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.19.15 AM</sub>
-  </td>
-</tr></table>
-
-<table><tr>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.20.44%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.20.44 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.20.44 AM</sub>
-  </td>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.21.00%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.21.00 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.21.00 AM</sub>
-  </td>
-</tr></table>
-
-<table><tr>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.21.16%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.21.16 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.21.16 AM</sub>
-  </td>
-  <td width="50%" valign="top" align="center">
-    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.24.46%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.24.46 AM.png" width="100%" />
-    <br/><sub>2026-05-13 at 10.24.46 AM</sub>
-  </td>
-</tr></table>
 
 ## In-Game
 
@@ -312,5 +231,84 @@ Each section below lists files in **chronological capture order** (by file date)
   <td width="50%" valign="top" align="center">
     <img src="Screenshots/Thumbnails/Screenshot%202026-05-13%20at%2010.24.13%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.24.13 AM.png" width="100%" />
     <br/><sub>2026-05-13 at 10.24.13 AM</sub>
+  </td>
+</tr></table>
+
+## Editor
+
+<table><tr>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.11.49%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.11.49 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.11.49 AM</sub>
+  </td>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.12.10%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.12.10 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.12.10 AM</sub>
+  </td>
+</tr></table>
+
+<table><tr>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.12.56%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.12.56 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.12.56 AM</sub>
+  </td>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.13.04%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.13.04 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.13.04 AM</sub>
+  </td>
+</tr></table>
+
+<table><tr>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.13.20%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.13.20 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.13.20 AM</sub>
+  </td>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.14.32%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.14.32 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.14.32 AM</sub>
+  </td>
+</tr></table>
+
+<table><tr>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.14.47%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.14.47 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.14.47 AM</sub>
+  </td>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.15.42%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.15.42 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.15.42 AM</sub>
+  </td>
+</tr></table>
+
+<table><tr>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.17.45%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.17.45 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.17.45 AM</sub>
+  </td>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.19.15%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.19.15 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.19.15 AM</sub>
+  </td>
+</tr></table>
+
+<table><tr>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.20.44%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.20.44 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.20.44 AM</sub>
+  </td>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.21.00%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.21.00 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.21.00 AM</sub>
+  </td>
+</tr></table>
+
+<table><tr>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.21.16%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.21.16 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.21.16 AM</sub>
+  </td>
+  <td width="50%" valign="top" align="center">
+    <img src="Screenshots/Editor/Screenshot%202026-05-13%20at%2010.24.46%E2%80%AFAM.png" alt="Screenshot 2026-05-13 at 10.24.46 AM.png" width="100%" />
+    <br/><sub>2026-05-13 at 10.24.46 AM</sub>
   </td>
 </tr></table>
