@@ -1,0 +1,26 @@
+{
+  "comment": "Paste these into the engine Character behavior (Properties panel). See IMPLEMENTATION-STEPS.md Section 2.2.",
+  "Is Default Character": true,
+  "Auto Forward": false,
+  "Health": 100,
+  "Walk Speed": 2.5,
+  "Run Speed": 9,
+  "Jump Height": 1,
+  "Climb Speed": 1,
+  "Max Slope (degrees)": 90,
+  "Look Speed": 0.2,
+  "Ground Acceleration": 0.3,
+  "Ground Deceleration": 0.4,
+  "Air Acceleration": 0.2,
+  "Air Deceleration": 0.1,
+  "Invert Forward Direction": false,
+  "Movement Animations": {
+    "Idle": "None",
+    "Walking": "None",
+    "Running": "None",
+    "Jumping": "None",
+    "Climb": "None",
+    "Crouching": "None",
+    "Falling": "None"
+  }
+}
